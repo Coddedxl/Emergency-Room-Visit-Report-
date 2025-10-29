@@ -1,0 +1,16 @@
+- Total Patients✔
+- Percentage of admitted patients and non-admitted patients✔
+- What is the average satisafaction of patients?✔
+- What is the percentage of patients that did not leave any rating✔
+- What is the patients average wait time? ✔
+- % of referred patients and walk-in patients✔
+- % of male and female ✔
+- Do we have more patient coming on the weekday or weekend?
+- Categorize patients into age groups: 0-2 (Infancy), 3-6 (Early Childhood),
+	7-12 (Middle Childhood), 13-17 (Teenager), and 18+ (Adult).
+	Then, determine which age group has the highest number of patients.
+- Total patients by Year
+- Total patients by month
+- Group patients into age buckets (0-10, 11-20, 21-30, 31-40, 41-50, 51-60, 61-70, 71+)
+	and calculate the average satisfaction score and average wait time for each
+	combination of patient race and age bucket.
